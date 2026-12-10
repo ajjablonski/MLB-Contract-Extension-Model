@@ -8,6 +8,8 @@ before or during arbitration. It is delivered as an interactive R Shiny app.
 
 **Live app:** https://ajjablonski.shinyapps.io/mlb-contract-model/
 
+![Contract Projector tab: Junior Caminero's projected contract](docs/contract_projector.png)
+
 **Author:** Anthony Jablonski, Northwestern University MSA '26 (Sports Analytics)
 
 ---
@@ -52,10 +54,19 @@ in the pool while screening out high-strikeout hitters who do neither.
 | Dataset | Players | Contents |
 |---|---|---|
 | `contract_value_with_model.xlsx` | 55 | Players projected to sign extensions (plus a few free agents): age, team, position, service time, 2027-2040 WAR projections, contract length, club options, market value and Worth Today |
-| `signings_before_or_during_arb.xlsx` | 55 | Extensions already signed before or during arbitration: length, total value, first season, options, service time, WAR projections for the remaining seasons |
+| `signings_before_or_during_arb.xlsx` | 55 | Extensions already signed, from pre-arbitration through the final arbitration year: length, total value, first season, options, service time, WAR projections for the remaining seasons |
 
 The 55 target players span 8 prospects with no MLB service, 21 pre-arbitration
 players, 17 arbitration players and 9 free agents.
+
+The 55 signed deals fall into three extension types, based on which years each
+deal buys:
+
+| Extension type | What the deal buys | Deals | Examples |
+|---|---|---|---|
+| **Pre-arbitration extension** | Pre-arbitration, arbitration and free-agent years | 32 | Ronald Acuña Jr., Corbin Carroll, Jackson Chourio |
+| **Arbitration extension** | Remaining arbitration years plus free-agent years | 20 | Rafael Devers, Matt Olson, Cal Raleigh |
+| **Veteran free-agent extension** | Free-agent years only: signed during the final arbitration year, starting the next season | 3 | Mookie Betts, Francisco Lindor, Vladimir Guerrero Jr. |
 
 **Sources:** 2027 WAR projections from FanGraphs Depth Charts; contracts and
 service time from Spotrac and Baseball Reference.
@@ -180,7 +191,7 @@ Projected values for the top candidates at default assumptions:
 | **Contract Projector** | One player's contract length, Worth Today, total market value and flat salary, with a WAR chart by contract status, a year-by-year table and the formula written out |
 | **Contract Years** | Slide a player's contract from 1 to 14 years and see how its value changes, compared with the model's length |
 | **All Projections** | Every target player under the current assumptions; download as CSV |
-| **Signed Extensions** | Deals already signed: market value of the remaining seasons against what is still owed, and where a selected player's projection falls among them |
+| **Signed Extensions** | Deals already signed, labeled by extension type: market value of the remaining seasons against what is still owed, and where a selected player's projection falls among them |
 | **Rule Check** | Every place the spreadsheet and the model rules disagree |
 | **Methodology** | The full set of rules |
 
