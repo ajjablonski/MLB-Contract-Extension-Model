@@ -8,8 +8,6 @@ before or during arbitration. It is delivered as an interactive R Shiny app.
 
 **Live app:** https://ajjablonski.shinyapps.io/mlb-contract-model/
 
-![Contract Projector tab: Junior Caminero's projected contract](docs/contract_projector.png)
-
 **Author:** Anthony Jablonski, Northwestern University MSA '26 (Sports Analytics)
 
 ---
