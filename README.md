@@ -8,6 +8,8 @@ before or during arbitration. It is delivered as an interactive R Shiny app.
 
 **Live app:** https://ajjablonski.shinyapps.io/mlb-contract-model/
 
+![Contract Projector tab: Junior Caminero's projected contract](docs/contract_projector.png)
+
 **Author:** Anthony Jablonski, Northwestern University MSA '26 (Sports Analytics)
 
 ---
@@ -110,6 +112,26 @@ since catchers decline earlier.
 
 Contracts can run up to 14 years (2027-2040). The model gives the longest length
 the rules allow; I can choose fewer years for an individual player.
+
+**Historical guide for early-career players.** Past extensions show a clear
+ceiling on how long teams commit to players who have not yet proven themselves
+in the majors, and I use it when choosing contract lengths for prospects and
+rookies:
+
+| When the player signed | Longest deal so far | Examples |
+|---|---|---|
+| **Prospect** (no MLB service, before his debut) | **8 years** | Jackson Chourio (8 yrs, $82M, 2023), Colt Emerson (8 yrs, $95M, 2026), Cooper Pratt (8 yrs, $50.75M, 2026) |
+| **Unproven rookie** (a few days to weeks of MLB service) | **9 years** | Konnor Griffin (9 yrs, $140M, 2026) |
+
+Konnor Griffin is the latest example of an unproven rookie signing the longest
+term: the Pirates gave him nine years after only five days of MLB service.
+
+The exception is Julio Rodríguez, who signed 12 guaranteed years during his 2022
+rookie season. He signed only after four months as an All-Star-level starter,
+though, so he was no longer an unproven player.
+
+*Sources:* [Earliest contract extensions in MLB history](https://www.mlb.com/news/earliest-contract-extensions-in-mlb-history/c-269677352) (MLB.com);
+[Mariners sign star rookie Julio Rodríguez to long-term contract extension](https://www.cbssports.com/mlb/news/mariners-close-to-signing-star-rookie-julio-rodriguez-to-14-year-contract-extension-per-reports) (CBS Sports).
 
 ### 4. Club options
 
